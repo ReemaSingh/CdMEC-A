@@ -135,9 +135,27 @@ pip install --no-index -r requirements.txt
 ```
 
 ## Citation
-If you use CdMEC-A in your research, please cite:
+If you use CdMEC-A in your research, please cite the preprint and/or the software repository:
 
-Reema Singh (2026). CdMEC-A: A pipeline for ARGs-MGEs spatial contextual analysis.GitHub repository:https://github.com/ReemaSingh/CdMEC-A
+### Preprint:
+
+Singh, R. (2026). CdMEC-A: Mapping the Spatial Mobilization Architecture of Antimicrobial Resistance Genes across Mobile Genetic Elements in Clostridioides difficile. Research Square. https://www.researchsquare.com/article/rs-11708297/v1
+
+### Software:
+
+Reema Singh (2026). CdMEC-A: A pipeline for ARGs-MGEs spatial contextual analysis. GitHub repository: https://github.com/ReemaSingh/CdMEC-A
+
+### bibtex
+
+@article{Singh2026_CdMECA_preprint,
+  author  = {Singh, Reema},
+  title   = {CdMEC-A: Mapping the Spatial Mobilization Architecture of Antimicrobial Resistance Genes across Mobile Genetic Elements in Clostridioides difficile},
+  journal = {Research Square},
+  year    = {2026},
+  url     = {https://www.researchsquare.com/article/rs-11708297/v1},
+  note    = {Preprint, rs-11708297/v1}
+}
+
 
 ## License
 This project is licensed under the **GNU General Public License v3.0**. See the [LICENSE](LICENSE) file for details.
